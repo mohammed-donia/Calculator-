@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-circle"></div>
+    <div class="bg-circle"></div>
+    <div class="bg-circle"></div>
+
+    <div class="calculator">
+        <div class="title">Calculator</div>
+
+        <div class="display">
+            <div class="expression" id="expr"></div>
+            <div class="result" id="result">0</div>
+        </div>
+
+        <div class="keys">
+            <button class="btn btn-clear" data-cmd="clear">C</button>
+            <button class="btn btn-del" data-cmd="del">⌫</button>
+            <button class="btn btn-op" data-cmd="op" data-value="%">%</button>
+            <button class="btn btn-op" data-cmd="op" data-value="/">÷</button>
+
+            <button class="btn btn-num" data-cmd="num" data-value="7">7</button>
+            <button class="btn btn-num" data-cmd="num" data-value="8">8</button>
+            <button class="btn btn-num" data-cmd="num" data-value="9">9</button>
+            <button class="btn btn-op" data-cmd="op" data-value="*">×</button>
+
+            <button class="btn btn-num" data-cmd="num" data-value="4">4</button>
+            <button class="btn btn-num" data-cmd="num" data-value="5">5</button>
+            <button class="btn btn-num" data-cmd="num" data-value="6">6</button>
+            <button class="btn btn-op" data-cmd="op" data-value="-">−</button>
+
+            <button class="btn btn-num" data-cmd="num" data-value="1">1</button>
+            <button class="btn btn-num" data-cmd="num" data-value="2">2</button>
+            <button class="btn btn-num" data-cmd="num" data-value="3">3</button>
+            <button class="btn btn-op" data-cmd="op" data-value="+">+</button>
+
+            <button class="btn btn-num btn-zero" data-cmd="num" data-value="0">0</button>
+            <button class="btn btn-num" data-cmd="dot">.</button>
+            <button class="btn btn-equal" data-cmd="equals">=</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
